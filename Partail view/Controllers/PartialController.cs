@@ -18,6 +18,11 @@ namespace Partail_view.Controllers
 
             return View();
         }
+
+        public IActionResult actionResult()
+        {
+            return View();
+        }
     }
 }
 
